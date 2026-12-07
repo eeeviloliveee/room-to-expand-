@@ -1,6 +1,46 @@
 # Room to Expand — Site Architecture & Copy
 
-_Reference document generated 2026-12-07. It describes the site as it currently stands in this repository._
+_Version 2, edited 2026-12-07. The page copy below is the reference document generated 2026-12-07 with the 22 edits in the change log applied. The architecture sections are unchanged._
+
+## Change log (version 2, copy edits to apply to the site)
+
+Edits made to the page copy below since the 2026-12-07 reference version. Each entry names the page and the change.
+
+1. **Session length, 90 minutes everywhere.** `/what-is-pantarei`: "Sessions usually run around an hour." is now "My sessions run about 90 minutes." `/sessions`: "runs about an hour" is now "runs about 90 minutes". `/faq`: "A session runs about an hour." is now "A session runs about 90 minutes." (update the FAQPage schema to match). Homepage unchanged.
+2. **Privacy policy, fonts.** `/privacy`, Fonts section: the Google Fonts paragraph is replaced with "The site's typefaces are hosted on this site itself. Loading them sends no data to any third party." "Last updated: August 2026" is now "December 2026".
+3. **"Certified," not "licensed."** Homepage, About me: "I am not a licensed practitioner yet." is now "I am not a certified practitioner yet."
+4. **"Massage table" everywhere.** "treatment table" (homepage, session section) and "bodywork table" (`/what-is-pantarei`, `/sessions`, `/faq` first-session answer and its schema, and the Allow post) are all now "massage table".
+5. **Who is it for, new opening.** Homepage, "Who is it for?": the heading "Anyone. & that's not a dodge: it's the point." is now "People who want to increase their capacity for everyday life." The first paragraph is rewritten and a new second paragraph added ("The only thing you have to bring to this work is curiosity, and a willingness to learn, unlearn, and relearn."). The three paragraphs after it are unchanged.
+6. **New hero text.** Homepage, under "For the curious. Not the convinced.": the two paragraphs starting "You don't need to believe in this." are replaced with two new paragraphs starting "We all have the capacity to live the full lives we deserve." See the homepage copy below for the full text.
+7. **Active participation and discomfort.** `/sessions`, the hands-on section: the three sentences from "It is not massage and nothing needs to be endured." to "not a patient." are replaced with new text about being an active participant, plus a new paragraph starting "There can be discomfort in this work." See the `/sessions` copy below for the full text.
+8. **Observation, not "it works."** Homepage, "What is Pantarei?": the paragraph "We don't fully understand the science behind why this works..." is replaced with a new paragraph starting "I do not fully understand the mechanics of this work, and I won't pretend to."
+9. **FAQ, belief.** `/faq`, "Do I have to believe in anything for this to work?": the opening of the answer is rewritten ("No. You do not have to believe in anything for this to work. You simply need the curiosity to start..."). The last two sentences are unchanged. Update the FAQPage schema to match.
+10. **FAQ, massage.** `/faq`, "Is somatic bodywork the same as massage?": "You leave a session knowing something..." is now "You may leave a session knowing something...". Update the FAQPage schema to match.
+11. **What the touch is for.** `/what-is-pantarei`, "What a session is actually like": "It is closer to being pointed at: here, this is where you hold that." is replaced with "It allows for a conversation that includes your nervous system. The practitioner uses their hands to let your body know that they are present, curious, and empathetic."
+12. **Homepage pull quotes.** All six "What people say" excerpts are reselected. Each is now one complete, unbroken sentence from the full testimonial. In page order: Merve ("I'm grateful for the way he creates a space of empathy and non-judgment..."), Savita ("They have a real gift for deeply listening..."), Ana ("It's fascinating to notice how the body reflects emotions."), Merve ("It felt like a space where I can truly be myself...", unchanged), Savita ("In my session, I was able to let some really intense emotions move through me..."), Ana ("He creates a space where it feels safe to open up, even when it's difficult."). The full testimonials on `/testimonials` are unchanged.
+13. **About me, "training."** Homepage, About me: "trained in Berlin" is now "training in Berlin".
+14. **Homepage links.** The two full sections stay at full length. A "Get in touch →" link to `#book` is added after "What happens in a session" and after "Who is it for?". "Read the full testimonial →" is removed from the first five pull quotes and kept only after the last one.
+15. **"Not shaming" added.** Homepage, "What this is not": a new list item "Not shaming" after "Not judgmental".
+16. **New FAQ entry, discomfort.** `/faq`: a new question "Will it be uncomfortable?" with its answer, placed after "What happens in the first session?". Add it to the FAQPage schema as well.
+17. **New FAQ entry, evidence.** `/faq`: a new question "How do you know this works?" with its answer, placed after "Do I have to believe in anything for this to work?". Add it to the FAQPage schema as well.
+18. **Cost wording.** Homepage banner: "Sessions are free." is now "Sessions are free while I finish my training." Homepage booking section: "Sessions are free. I am also open to trades." is now "Sessions are free while I finish it." `/faq`, "How many sessions do I need?": "There is no required package and no upsell waiting at the end." is now "There is no set number." (update the FAQPage schema). No mention of trades, packages or upsells remains.
+19. **No bare "bodywork."** Homepage banner: "a bodywork practice" is now "a somatic bodywork practice". Homepage line above the tagline: "Pantarei Approach Bodywork · Berlin" is now "Pantarei Approach · Berlin". `/sessions`: the heading "The bodywork" is now "The hands-on work". Allow post: "In my bodywork practice" is now "In my somatic bodywork practice". Savita's testimonial is unchanged.
+20. **Booking section label.** Homepage: the small label "Join me on this journey" is now "I am excited to meet your curiosity". The heading under it is unchanged.
+21. **FAQ, where and language.** `/faq`, "Where are you, and in what language do you work?": "I am American-Canadian" is now "I am a North American". Update the FAQPage schema to match.
+22. **Confidentiality line moved.** Homepage, "What happens in a session": "Everything shared in a session stays between us." moves from directly under the heading to the end of the section, after "The session serves what you actually are." and before the new "Get in touch →" link.
+
+### Files to update alongside the copy
+
+- **FAQPage schema on `/faq`:** it mirrors the visible Q&A word for word, so it needs entries 1, 4, 9, 10, 16, 17, 18 and 21 applied to it as well (two new questions, five changed answers).
+- **`llms.txt`:** update the site summary for the 90-minute session length, the free-while-training wording, and the new "Who is it for?" opening.
+- **`/privacy`:** change the "Last updated" date (entry 2).
+- **No change needed:** `sitemap.xml`, `robots.txt`, `feed.xml`, page titles and meta descriptions.
+
+### Action items for Sean (no copy change)
+
+- Return to weekly blog posts. The newsletter line "A new reflection most weeks" stays as it is.
+- Blog post topics chosen during this review: Intentional Attention (the first train note); "Curiosity is the beginning, middle, and end" (the second train note); "Learn, unlearn, relearn" (the third tattoo post, after Allow and Feel the feels), using this passage as starting material: "Most of us learned what sadness, strength, and rest mean a long time ago, and never checked since. I am not here to teach you new definitions. A session is a place to feel what is underneath the old ones, and decide for yourself what still fits."
+- Further blog topics: emotions in the front seat, reactions as backseat drivers; the friendship ladder with a feeling; friction as the place where growth happens; tolerance is the midpoint, kinship is the work; the 72 micro-seasons and emotional nuance; keeping promises to yourself; revisiting The Box (less crowded, not bigger).
 
 Room to Expand is the single‑practitioner marketing site for **Sean Paul Denny's** Pantarei somatic bodywork practice in Neukölln, Berlin. It is a static, hand‑built site: warm "Interior Light" palette (cream, sage, clay), Spectral (serif display) + Hanken Grotesk (body).
 
@@ -97,32 +137,30 @@ The full visible copy of each page, extracted from the current HTML. Headers sho
 
 A note before you read on
 
-I am a student of the Pantarei Approach, a bodywork practice developed here in Berlin. I am not yet a certified practitioner, and I am looking for people willing to experience sessions with me as I develop my skills.
+I am a student of the Pantarei Approach, a somatic bodywork practice developed here in Berlin. I am not yet a certified practitioner, and I am looking for people willing to experience sessions with me as I develop my skills.
 
-Sessions are free.
+Sessions are free while I finish my training.
 
 If you are open to being part of that process, everything below is for you.
 
 ### Room to Expand: Pantarei somatic bodywork in Berlin
 
-_Pantarei Approach Bodywork · Berlin_
+_Pantarei Approach · Berlin_
 
 For the curious. Not the convinced.
 
-You don't need to believe in this. You don't need to have the right words for what you're carrying, or know what you're looking for, or feel ready in any particular way.
+We all have the capacity to live the full lives we deserve. You don't have to believe in this work to begin.
 
-You just need a spark of curiosity. That's enough to begin.
+Everything you are carrying is welcome as it is. By meeting it with curiosity, empathy, and non-judgment, we can change your relationship with it. That is what builds capacity.
 
 Get in touch →
 What is Pantarei?
 
 _What people say_
 
-> "Sean holds space in a really special way, with a presence that's grounded and calming."
+> "I'm grateful for the way he creates a space of empathy and non-judgment, allowing a genuine sense of exploration to unfold."
 
-Savita
-
-Read the full testimonial →
+Merve
 
 _What is Pantarei?_
 
@@ -144,27 +182,23 @@ It is not treatment. It is not therapy. It is not trying to fix or solve anythin
 
 What it is, is a guided exploration of yourself, led entirely by you and facilitated by me. The intelligence is yours. The discoveries are yours. I am here to help you access what is already within you: the knowledge, the understanding, the capacity that you may not yet know you have.
 
-We don't fully understand the science behind why this works. What we do know, through observation and direct experience, is that it does.
+I do not fully understand the mechanics of this work, and I won't pretend to. I believe in it because of observation: I have seen positive results consistently, over many sessions. I would ask you to trust your own observation in the same way.
 
 Pantarei sessions do not replace medical or psychiatric care. If you have concerns about whether this is appropriate for your situation, please speak with your doctor or therapist first.
 
 _What people say_
 
-> "Creating space to really feel what is happening in my body has been very meaningful for me."
+> "They have a real gift for deeply listening and asking thought provoking questions (not steering you anywhere, just gently opening up angles you hadn't considered so you can come to your own realizations)."
 
-Merve
-
-Read the full testimonial →
+Savita
 
 _What happens in a session_
 
 #### Roughly an hour and a half. It begins with conversation.
 
-Everything shared in a session stays between us.
-
 Not "tell me about your childhood," but an open space for you to share whatever you want me to know. What you choose to share, and what you don't, both tell us something. There is no right answer and no wrong starting point.
 
-From there we move to a treatment table. You remain fully clothed throughout. This is not massage. The touch is a way of connecting to the part of the body where you are feeling whatever has come up in conversation, helping you locate in your body what you may only know so far in your mind.
+From there we move to a massage table. You remain fully clothed throughout. This is not massage. The touch is a way of connecting to the part of the body where you are feeling whatever has come up in conversation, helping you locate in your body what you may only know so far in your mind.
 
 If you don't know how you feel, that's fine. If you know how you feel but have no sense of where it lives in your body, that's also fine. We start wherever you are.
 
@@ -174,13 +208,15 @@ What many people find is that feelings which have been demanding attention begin
 
 You might leave wanting to stretch, to move, to feel the space around you. You might want to lie quietly and integrate. Both are right. The session serves what you actually are.
 
+Everything shared in a session stays between us.
+
+Get in touch →
+
 _What people say_
 
-> "He creates a space where it feels safe to open up, even when it's difficult."
+> "It's fascinating to notice how the body reflects emotions."
 
 Ana
-
-Read the full testimonial →
 
 _What this is not_
 
@@ -191,6 +227,7 @@ Not treatment
 Not trying to fix or solve
 Not led by the practitioner
 Not judgmental
+Not shaming
 Not about making you feel good or positive
 Not about getting rid of anything
 
@@ -200,13 +237,13 @@ _What people say_
 
 Merve
 
-Read the full testimonial →
-
 _Who is it for?_
 
-#### Anyone. & that's not a dodge: it's the point.
+#### People who want to increase their capacity for everyday life.
 
-Pantarei doesn't require a diagnosis, a crisis, or a particular kind of problem. Curiosity is the only entry requirement.
+Capacity at work, at home, in relationships. Pantarei doesn't require a diagnosis, a crisis, or a particular kind of problem.
+
+The only thing you have to bring to this work is curiosity, and a willingness to learn, unlearn, and relearn.
 
 What people bring varies enormously. Some arrive feeling like the world is too much, overwhelmed, anxious, compressed into a smaller version of themselves. Some are navigating a transition: a relationship, a loss, a career, an identity. Some feel stuck in a pattern they can see clearly but can't seem to move. Some are simply drawn to understanding themselves better and have run out of road with words alone.
 
@@ -214,13 +251,13 @@ What they share is this: a sense that something in them knows more than they hav
 
 You don't need to arrive with a clear question. You don't need to know what you're looking for. You just need to be willing to be present with yourself for an hour and a half, and to let that be enough to begin.
 
+Get in touch →
+
 _What people say_
 
-> "Sean asks the right questions, truly listens, and his gentle, understanding tone makes each session feel both supportive and grounded."
+> "In my session, I was able to let some really intense emotions move through me, and it felt both safe and freeing."
 
-Ana
-
-Read the full testimonial →
+Savita
 
 Sean · student practitioner, Berlin
 
@@ -228,23 +265,23 @@ _About me_
 
 #### My name is Sean, and I am building my practice.
 
-I am a student of the Pantarei Approach, trained in Berlin. I am not a licensed practitioner yet. What I am is someone who has experienced this work from the inside, who came to it skeptical, disconnected, and out of options, and found something real. I am learning to offer others what was offered to me.
+I am a student of the Pantarei Approach, training in Berlin. I am not a certified practitioner yet. What I am is someone who has experienced this work from the inside, who came to it skeptical, disconnected, and out of options, and found something real. I am learning to offer others what was offered to me.
 
 A tattoo artist needs people willing to be tattooed. I need people willing to be present with me as I develop my craft. In return, I bring genuine care, full attention, and a deep respect for whatever you carry into the room.
 
 _What people say_
 
-> "I always feel safe to express and explore whatever comes up it felt both safe and freeing."
+> "He creates a space where it feels safe to open up, even when it's difficult."
 
-Savita
+Ana
 
 Read the full testimonial →
 
-_Join me on this journey_
+_I am excited to meet your curiosity_
 
 #### If something here made you lean forward, that's enough.
 
-I am looking for people in Berlin who are open to experiencing a Pantarei session as I continue my training. Sessions are free. I am also open to trades.
+I am looking for people in Berlin who are open to experiencing a Pantarei session as I continue my training. Sessions are free while I finish it.
 
 In person, Berlin only.
 
@@ -277,7 +314,7 @@ The founders were long-time practitioners of the Grinberg Method, a body-based t
 
 #### What a session is actually like
 
-You arrive, you sit down, and you talk about what you want to look at. Not your childhood by default, not your dreams. Something current: a decision you keep postponing, a tension you carry into every meeting, a feeling you can name but not locate. Then you lie down on a bodywork table, fully clothed, and the practitioner works with touch while the conversation continues. The touch is not massage. It is closer to being pointed at: here, this is where you hold that. Sessions usually run around an hour.
+You arrive, you sit down, and you talk about what you want to look at. Not your childhood by default, not your dreams. Something current: a decision you keep postponing, a tension you carry into every meeting, a feeling you can name but not locate. Then you lie down on a massage table, fully clothed, and the practitioner works with touch while the conversation continues. The touch is not massage. It allows for a conversation that includes your nervous system. The practitioner uses their hands to let your body know that they are present, curious, and empathetic. My sessions run about 90 minutes.
 
 #### What it is not
 
@@ -306,7 +343,7 @@ _What happens, start to finish_
 
 ### What to expect in a session
 
-A Pantarei somatic bodywork session at Room to Expand runs about an hour and has two parts that blend into each other: conversation and hands-on work. Here is the whole thing, start to finish, so nothing is a surprise.
+A Pantarei somatic bodywork session at Room to Expand runs about 90 minutes and has two parts that blend into each other: conversation and hands-on work. Here is the whole thing, start to finish, so nothing is a surprise.
 
 #### Before you arrive
 
@@ -316,9 +353,11 @@ Nothing to prepare. Wear something comfortable. You do not need to know exactly 
 
 We start sitting across from each other, talking. Not an intake form, an actual conversation. What is present for you right now, what keeps repeating, what you would like to be different. My job in this part is to listen well and to be honest with you, not to nod along.
 
-#### The bodywork
+#### The hands-on work
 
-Then you lie down on a bodywork table, fully clothed, and I work with touch while the conversation continues. The touch varies: sometimes still, sometimes moving, sometimes just a hand resting where you happen to hold your entire week. It is not massage and nothing needs to be endured. If anything is uncomfortable, you say so and it changes. You are a participant the whole way through, not a patient.
+Then you lie down on a massage table, fully clothed, and I work with touch while the conversation continues. The touch varies: sometimes still, sometimes moving, sometimes just a hand resting where you happen to hold your entire week. It is not massage, and it is not a one-way treatment. It is an active conversation, and you are a participant the whole way through. I ask you to speak up about how you are feeling and about what you are receiving, and if you want something to change, you say so and it changes.
+
+There can be discomfort in this work. It can be in allowing emotions to come up, in receiving touch, or in feeling like you might be too much. All of it is welcome. All of you is welcome.
 
 #### After
 
@@ -355,7 +394,7 @@ The Pantarei Approach is a somatic bodywork method founded in Berlin in 2016 by 
 
 #### Is somatic bodywork the same as massage?
 
-No. Massage works on your muscles to release physical tension, and you mostly receive it passively. In a Pantarei session you stay an active participant the whole time. The conversation continues during the hands-on work, and the touch is there to direct your attention, not to knead anything out of you. You leave a massage relaxed. You leave a session knowing something about yourself you did not know before, and sometimes also relaxed.
+No. Massage works on your muscles to release physical tension, and you mostly receive it passively. In a Pantarei session you stay an active participant the whole time. The conversation continues during the hands-on work, and the touch is there to direct your attention, not to knead anything out of you. You leave a massage relaxed. You may leave a session knowing something about yourself you did not know before, and sometimes also relaxed.
 
 #### Is this therapy?
 
@@ -363,7 +402,11 @@ No. Pantarei is not psychotherapy and sessions do not diagnose or treat any medi
 
 #### Do I have to believe in anything for this to work?
 
-No. There is no energy talk and nothing to take on faith. The premise is ordinary: your body is involved in everything you experience, and paying attention to it gives you information that thinking alone does not. You are allowed to stay skeptical the entire time. Skeptics tend to make good clients because they notice what actually changes.
+No. You do not have to believe in anything for this to work. You simply need the curiosity to start, and to begin to understand how your body is involved in everything you experience. Paying attention to it gives you information that thinking alone does not. You are allowed to stay skeptical the entire time. Skeptics tend to make good clients because they notice what actually changes.
+
+#### How do you know this works?
+
+I do not fully understand the mechanics of this work, and I won't pretend to. I believe in it because of observation: I have seen positive results consistently, over many sessions. I would ask you to trust your own observation in the same way.
 
 #### What does "student practitioner" mean?
 
@@ -371,7 +414,11 @@ It means I am completing the Pantarei Approach professional training here in Ber
 
 #### What happens in the first session?
 
-We talk for a while about what you want to look at. Then you lie down on a bodywork table, fully clothed, and I work with touch while we keep talking. A session runs about an hour. Afterward most people need a few minutes before they want to rejoin traffic. There is no preparation needed and nothing to bring.
+We talk for a while about what you want to look at. Then you lie down on a massage table, fully clothed, and I work with touch while we keep talking. A session runs about 90 minutes. Afterward most people need a few minutes before they want to rejoin traffic. There is no preparation needed and nothing to bring.
+
+#### Will it be uncomfortable?
+
+It can be. There can be discomfort in allowing emotions to come up, in receiving touch, or in feeling like you might be too much. All of it is welcome. You are an active participant the whole way through, and if you want something to change, you say so and it changes.
 
 #### Do I keep my clothes on?
 
@@ -379,7 +426,7 @@ Yes, the entire time. Comfortable clothes are ideal.
 
 #### Where are you, and in what language do you work?
 
-Sessions take place in Neukölln, Berlin, near Schönleinstraße. I work in English. I am American-Canadian and have lived in Berlin for ten years.
+Sessions take place in Neukölln, Berlin, near Schönleinstraße. I work in English. I am a North American and have lived in Berlin for ten years.
 
 #### What kinds of things do people bring to sessions?
 
@@ -387,7 +434,7 @@ Decisions they keep postponing. A tension that shows up before every difficult c
 
 #### How many sessions do I need?
 
-There is no required package and no upsell waiting at the end. One session gives you a real experience of the work. Some things unfold better over a handful of sessions. You will be able to tell the difference yourself, which is rather the point of the practice.
+There is no set number. One session gives you a real experience of the work. Some things unfold better over a handful of sessions. You will be able to tell the difference yourself, which is rather the point of the practice.
 
 ---
 
@@ -598,7 +645,7 @@ I've tested this since the tattoo. There was a colleague whose background and wa
 
 #### Holding the space
 
-These days, "allow" has a second job. In my bodywork practice, someone is on the table, and my work is to hold a non-judgmental space for whatever shows up.
+These days, "allow" has a second job. In my somatic bodywork practice, someone is on the table, and my work is to hold a non-judgmental space for whatever shows up.
 
 This is where the word really shines, because it truly is that simple: allow the person in the room to be who they are, right now, in this moment. Not where they came from. Not what they did right or wrong. Just who is in front of me, here and now.
 
@@ -614,7 +661,7 @@ No. It's not silly. Part of holding non-judgmental space is catching people in t
 
 #### Simple, not easy
 
-You will probably never have someone on a bodywork table. But you already have someone in your life who is mid-confession. A partner finally saying the thing. A kid staring at the floor. A colleague starting with "this might sound stupid."
+You will probably never have someone on a massage table. But you already have someone in your life who is mid-confession. A partner finally saying the thing. A kid staring at the floor. A colleague starting with "this might sound stupid."
 
 If you want to be the person who can hold that moment, here's where it starts: see the person in front of you. Not through your own eyes, not through your own lived experience. Just see who is there, right then.
 
@@ -892,7 +939,7 @@ The site is hosted on Netlify. Like any web host, Netlify processes technical da
 
 #### Fonts
 
-The site currently loads its typefaces from Google Fonts, which means your IP address is transmitted to Google when a page loads. Legal basis: legitimate interest in consistent presentation (Art. 6(1)(f) GDPR).
+The site's typefaces are hosted on this site itself. Loading them sends no data to any third party.
 
 #### External links
 
@@ -922,7 +969,7 @@ Under the GDPR you have the right to:
 
 To exercise any of these, email seanpauldenny@gmail.com. For Berlin, the supervisory authority is the Berliner Beauftragte für Datenschutz und Informationsfreiheit.
 
-Last updated: August 2026. This policy may change as the site changes; the current version always lives at this address.
+Last updated: December 2026. This policy may change as the site changes; the current version always lives at this address.
 
 ---
 
