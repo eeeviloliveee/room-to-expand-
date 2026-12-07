@@ -1,0 +1,10 @@
+# Netlify configuration for Room to Expand.
+#
+# The site is plain static HTML served from the repository root with no build
+# step. This config keeps internal docs in the repo but out of the public
+# deploy: the command runs on Netlify's ephemeral build checkout (not the
+# GitHub repo) and removes docs/ before the root is published.
+
+[build]
+  publish = "."
+  command = "rm -rf docs"
