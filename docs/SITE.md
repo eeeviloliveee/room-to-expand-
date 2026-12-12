@@ -214,9 +214,9 @@ Get in touch →
 
 _What people say_
 
-> "It's fascinating to notice how the body reflects emotions."
+> "After the sessions, I always feel soft, grounded, and more authentic - unapologetically myself."
 
-Ana
+Nele
 
 _What this is not_
 
@@ -462,6 +462,10 @@ Savita
 > I've had a couple of sessions with Sean, and each time the experience has been remarkable. He creates a space where it feels safe to open up, even when it's difficult. It's fascinating to notice how the body reflects emotions. His guidance, combined with contact to the body area involved, helps calm the nervous system and brings relief. Sean asks the right questions, truly listens, and his gentle, understanding tone makes each session feel both supportive and grounded. I can definitely say, that Sean's practice of the Panterai approach works, and his sessions are effective while remaining deeply respectful of your experience.
 
 Ana
+
+> As a FLINTA* person, I can highly recommend working with Sean. Thanks to their great gentleness, respect, and curiosity, I always felt comfortable and safe. They place great emphasis on ensuring that this space and time belong entirely to you and they are always open to any kind of feedback. Since I have a tendency to fall into a freeze and often find it difficult to perceive or communicate my own needs and also boundaries, working with Sean has provided a wonderful framework for exploring exactly that. Under their touch, I can literally feel myself softening and settling - which creates space to bring my emotions into alignment with my physical sensations. Sean's questions and suggestions have helped me gain new perspectives on recurring, challenging issues that I've brought into our sessions. After the sessions, I always feel soft, grounded, and more authentic - unapologetically myself.
+
+Nele
 
 ---
 
